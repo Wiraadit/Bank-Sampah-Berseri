@@ -3,8 +3,7 @@ module bank-sampah-berseri
 go 1.27.0
 
 require (
-	go get github.com/jackc/pgx/v5
-	go get github.com/jackc/pgx/v5/stdlib
+	github.com/go-sql-driver/mysql v1.10.1
 	golang.org/x/crypto v0.58.0
 )
 
